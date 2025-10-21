@@ -1,0 +1,14 @@
+:root {
+    --font: "Open Sans", sans-serif;
+    --primary: #FE724C;
+    --primary-hover: #df6442;
+    --white-color: #FFFFFF;
+    --text: #000000;
+    --text-secondary: #5b5b5e;
+    --separator-color: #D4D6E0;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+}
